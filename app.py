@@ -506,7 +506,7 @@ if st.session_state.pdf_stats:
 
         st.caption(
             "Retrieval distance threshold may need testing "
-            with different PDFs and questions."
+            "with different PDFs and questions."
         )
 
 
