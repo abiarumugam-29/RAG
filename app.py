@@ -19,12 +19,12 @@ from langchain_chroma import Chroma
 # -------------------- PAGE SETUP --------------------
 
 st.set_page_config(
-    page_title="Multilingual PDF RAG Chatbot",
+    page_title="Multilingual AI-Powered PDF Assistant",
     page_icon="📄",
     layout="wide",
 )
 
-st.title("🌐 Multilingual PDF RAG Chatbot")
+st.title("🌐Multilingual AI-Powered PDF Assistant")
 st.caption(
     "Ask questions about your PDF in your preferred language."
 )
